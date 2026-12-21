@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160.00mm" height="173.20mm" viewBox="0 0 160.00 173.20">
+  <title>Yili Peptide 3 mL Single-Vial Box Dieline — 41 × 21 × 66 mm</title>
+  <rect x="0" y="0" width="160.00" height="173.20" fill="#ffffff" />
+  <text x="12.00" y="8.5" font-family="Arial, sans-serif" font-size="4.4" font-weight="bold" fill="#1e2a6d">Yili Peptide 3 mL Single-Vial Box Dieline — 41 × 21 × 66 mm</text>
+  <text x="12.00" y="13.5" font-family="Arial, sans-serif" font-size="2.9" fill="#556377">Red = Cut · Green Dashed = Crease · 1:1 Scale (mm) · Add 2–3 mm bleed outside cut line · yilipeptide.com</text>
+  <g fill="none" stroke="#e0272d" stroke-width="0.35">
+    <path d="M 24.00 61.60 L 12.00 64.60 L 12.00 124.60 L 24.00 127.60" />
+    <path d="M 24.00 61.60 L 24.00 40.60 L 27.00 40.60 L 27.00 32.00 Q 27.00 28.00 31.00 28.00 L 58.00 28.00 Q 62.00 28.00 62.00 32.00 L 62.00 40.60 L 65.00 40.60 L 65.00 61.60" />
+    <path d="M 65.50 61.60 L 68.00 46.50 L 83.00 46.50 L 85.50 61.60" />
+    <path d="M 86.00 61.60 L 127.00 61.60" />
+    <path d="M 127.50 61.60 L 130.00 46.50 L 145.00 46.50 L 147.50 61.60" />
+    <path d="M 148.00 61.60 L 148.00 127.60" />
+    <path d="M 24.00 127.60 L 65.00 127.60" />
+    <path d="M 65.50 127.60 L 68.00 142.70 L 83.00 142.70 L 85.50 127.60" />
+    <path d="M 86.00 127.60 L 86.00 148.60 L 89.00 148.60 L 89.00 157.20 Q 89.00 161.20 93.00 161.20 L 120.00 161.20 Q 124.00 161.20 124.00 157.20 L 124.00 148.60 L 127.00 148.60 L 127.00 127.60" />
+    <path d="M 127.50 127.60 L 130.00 142.70 L 145.00 142.70 L 147.50 127.60" />
+  </g>
+  <g fill="none" stroke="#16a34a" stroke-width="0.3" stroke-dasharray="1.6 1.1">
+    <path d="M 24.00 61.60 L 24.00 127.60" />
+    <path d="M 65.00 61.60 L 65.00 127.60" />
+    <path d="M 86.00 61.60 L 86.00 127.60" />
+    <path d="M 127.00 61.60 L 127.00 127.60" />
+    <path d="M 24.00 61.60 L 86.00 61.60" />
+    <path d="M 127.00 61.60 L 148.00 61.60" />
+    <path d="M 27.00 40.60 L 62.00 40.60" />
+    <path d="M 65.00 127.60 L 148.00 127.60" />
+    <path d="M 89.00 148.60 L 124.00 148.60" />
+  </g>
+  <g font-family="Arial, sans-serif" font-size="3.2" fill="#475569" text-anchor="middle">
+    <text x="44.50" y="94.60">Back (41 mm)</text>
+    <text x="75.50" y="94.60">21 mm</text>
+    <text x="106.50" y="94.60">Front (41×66 mm)</text>
+    <text x="137.50" y="94.60">21 mm</text>
+  </g>
+</svg>

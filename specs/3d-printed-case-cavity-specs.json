@@ -1,0 +1,83 @@
+{
+  "publisher": "Yili Peptide",
+  "sourceUrl": "https://yilipeptide.com/3d-printed-peptide-storage-cases/",
+  "wholesaleGuideUrl": "https://yilipeptide.com/wholesale-3d-printed-peptide-cases/",
+  "license": "MIT",
+  "updated": "2026-12-21",
+  "note": "Reference tolerances for 3D-printed rigid protective storage cases (PETG / PLA+). Always confirm actual capped container OD, height, and pen clip geometry with physical samples prior to production.",
+  "materials": [
+    {
+      "id": "petg",
+      "name": "PETG",
+      "recommendedEnvironments": ["Refrigerated (2 to 8 C)", "Freezer (-20 C)", "Frequent transit & travel"],
+      "coldImpactToughness": "High impact resistance at sub-zero temperatures; less brittle when dropped from freezer storage",
+      "surfaceCleaning": "Resistant to routine isopropyl alcohol wiping and minor condensation splashes"
+    },
+    {
+      "id": "pla-plus",
+      "name": "PLA+",
+      "recommendedEnvironments": ["Room-temperature display", "Presentation kits", "Specialty matte & gradient color runs"],
+      "coldImpactToughness": "Rigid at ambient temperatures; handle carefully when chilled below freezing",
+      "surfaceCleaning": "Dry or light damp wipe recommended; avoid prolonged solvent exposure"
+    }
+  ],
+  "constructionDefaults": {
+    "nominalWallThicknessMm": 2.0,
+    "hingeHardware": "Stainless steel screw hinge pins (hinged snap-latch cases)",
+    "lidLiner": "High-elasticity shock-absorbing black foam / sponge top liner",
+    "customToolingFeeUsd": 0,
+    "sampleTurnaroundHours": "24-72",
+    "moqUnitsPerDesign": 20
+  },
+  "supportedContainerFormats": [
+    {
+      "format": "vial-2ml",
+      "label": "2 mL Compact Glass Vial",
+      "refContainerOdMm": 16,
+      "refContainerHeightMm": 35,
+      "typicalCaseFormats": ["4-8 cavity travel case", "32-100+ cavity freezer organizer"]
+    },
+    {
+      "format": "vial-3ml",
+      "label": "3 mL Lyophilized Peptide Vial",
+      "refContainerOdMm": 16,
+      "refContainerHeightMm": 38,
+      "typicalCaseFormats": ["4-9 cavity travel case", "7-cavity knurled round twist canister", "32-100+ cavity freezer organizer"]
+    },
+    {
+      "format": "vial-5ml",
+      "label": "5 mL Mid-Size Glass Vial",
+      "refContainerOdMm": 22,
+      "refContainerHeightMm": 40,
+      "typicalCaseFormats": ["6-24 cavity hinged organizer", "Mixed vial + diluent combo box"]
+    },
+    {
+      "format": "vial-10ml",
+      "label": "10 mL Peptide / Diluent Vial",
+      "refContainerOdMm": 22,
+      "refContainerHeightMm": 50,
+      "typicalCaseFormats": ["6-20 cavity hinged case", "Mixed 3 mL + 10 mL starter kit box"]
+    },
+    {
+      "format": "vial-20ml",
+      "label": "20 mL Large Research Vial",
+      "refContainerOdMm": 30,
+      "refContainerHeightMm": 58,
+      "typicalCaseFormats": ["Custom multi-cavity lab organizer"]
+    },
+    {
+      "format": "pen-3ml-single-chamber",
+      "label": "3 mL Single-Chamber Reusable / Disposable Pen",
+      "refContainerOdMm": 16,
+      "refContainerHeightMm": 160,
+      "typicalCaseFormats": ["Single-pen contoured hard case", "Pen + spare 3 mL cartridge + vial combo case"]
+    },
+    {
+      "format": "pen-4ml-dual-chamber",
+      "label": "4 mL Dual-Chamber Peptide Pen",
+      "refContainerOdMm": 18,
+      "refContainerHeightMm": 175,
+      "typicalCaseFormats": ["Single-pen or 2-pen protective case with actuator clearance", "Dual-chamber pen + cartridge combo tray"]
+    }
+  ]
+}
