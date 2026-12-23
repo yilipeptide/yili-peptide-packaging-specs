@@ -23,7 +23,7 @@ Need an interactive millimeter/inch SVG label blank generator with live bleed an
 | 10 mL Peptide / Diluent Vial | Ø 22 × 50 | 50 × 30 | 1.97 × 1.18 | 2 mm | 45 × 27 × 75 |
 | 20 mL Large Research Vial | Ø 30 × 58 | 75 × 32 | 2.95 × 1.26 | 2 mm | Custom / foam tray |
 | 10 mL Metered Nasal Spray Bottle | Ø 22 × 94 | 65 × 28 | 2.56 × 1.10 | 2 mm | 45 × 25 × 120 (ref) · 49.5 × 28 × 132 (tall Ø 25×105) |
-| 3 mL Single-Chamber Injection Pen | Ø 16 × 160 | 42 × 52 | 1.65 × 2.05 | 2 mm | Custom pen carton / EVA rigid box |
+| 3 mL Single-Chamber Injection Pen | Ø 16–17 × 160–171 | 42 × 52 | 1.65 × 2.05 | 2 mm | Custom pen carton / PET blister / EVA rigid box |
 | 4 mL Dual-Chamber Injection Pen | Ø 18 × 175 | 46 × 55 | 1.81 × 2.17 | 2 mm | Custom dual-chamber pen box / EVA tray |
 
 ---
@@ -57,6 +57,7 @@ Related technical guides on `yilipeptide.com`:
 - **Folding Cartons, Rigid Boxes & CMYK Labels (MOQ 20/spec):** [Custom Peptide Packaging & Print Guide](https://yilipeptide.com/custom-peptide-packaging/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_custom_packaging)
 - **Rigid 3D-Printed Vial & Pen Protective Cases ($0 Mold Fee, MOQ 20):** [Custom 3D-Printed Peptide Storage Cases](https://yilipeptide.com/3d-printed-peptide-storage-cases/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_3d_cases)
 - **Dual-Chamber 4 mL Cartridges & Empty Pen Housings:** [Dual-Chamber Peptide Pens & Cartridges Guide](https://yilipeptide.com/dual-chamber-peptide-pens/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_dual_chamber)
+- **Companion Engineering Repository:** [Single-Chamber & Dual-Chamber Injection Pen Cartridge Specs](https://github.com/yilipeptide/injection-pen-cartridge-specs) (3 mL vs. 4 mL hardware dimensions, 60U dial math, ISO 11608-2 needle compatibility & 6 pen-box insert layouts)
 
 ---
 

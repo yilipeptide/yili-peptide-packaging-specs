@@ -2,7 +2,7 @@
   "publisher": "Yili Peptide",
   "sourceUrl": "https://yilipeptide.com/resources/peptide-vial-label-size-chart/",
   "license": "Free public reference specification for peptide brand owners and packaging designers",
-  "updated": "2026-12-13",
+  "updated": "2026-12-23",
   "note": "Reference dimensions only. Always measure actual physical containers before final print or die-cut tooling.",
   "containers": [
     { "id": "vial-3ml", "name": "3 mL Lyophilized Peptide Vial", "outerDiameterMm": 16, "totalHeightMm": 38, "labelWidthMm": 40, "labelHeightMm": 20, "bleedMm": 2, "stockCartonMm": "41 x 21 x 66", "dualVialStockCartonMm": "58 x 20 x 58" },
@@ -11,7 +11,7 @@
     { "id": "vial-5ml", "name": "5 mL Mid-Size Glass Vial", "outerDiameterMm": 22, "totalHeightMm": 40, "labelWidthMm": 50, "labelHeightMm": 20, "bleedMm": 2 },
     { "id": "vial-20ml", "name": "20 mL Large Research Vial", "outerDiameterMm": 30, "totalHeightMm": 58, "labelWidthMm": 75, "labelHeightMm": 32, "bleedMm": 2 },
     { "id": "nasal-spray-10ml", "name": "10 mL Metered Nasal Spray Bottle (0.1 mL/spray)", "outerDiameterMm": 22, "totalHeightMm": 94, "labelWidthMm": 65, "labelHeightMm": 28, "bleedMm": 2, "refCartonMm": "45 x 25 x 120 (with paperboard insert)", "tallBottleFactoryExampleCartonMm": "49.5 x 28 x 132 (for OD 25 x 105 mm bottle)" },
-    { "id": "pen-3ml", "name": "3 mL Single-Chamber Injection Pen", "outerDiameterMm": 16, "totalHeightMm": 160, "labelWidthMm": 42, "labelHeightMm": 52, "bleedMm": 2 },
+    { "id": "pen-3ml", "name": "3 mL Single-Chamber Injection Pen (Disposable / Reusable 60U)", "outerDiameterMm": 17, "totalHeightMm": 171, "reusableRefOdMm": 16, "reusableRefHeightMm": 160, "labelWidthMm": 42, "labelHeightMm": 52, "bleedMm": 2 },
     { "id": "pen-4ml-dual", "name": "4 mL Dual-Chamber Injection Pen", "outerDiameterMm": 18, "totalHeightMm": 175, "labelWidthMm": 46, "labelHeightMm": 55, "bleedMm": 2 }
   ]
 }
