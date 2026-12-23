@@ -1,0 +1,36 @@
+{
+  "title": "Yili Peptide Packaging Specs: 1:1 Box Dielines (SVG/PDF), Container Label Dimensions & 3D-Printed Cold-Storage Case Tolerances",
+  "description": "<p>Open-source packaging engineering dataset and 1:1 millimeter-scale vector box dielines maintained by <a href=\"https://yilipeptide.com/\">Yili Peptide</a> for research-material brand owners, packaging engineers, and graphic designers.</p><ul><li>Flat wrap-around label dimensions (mm &amp; inches) for 2 mL, 3 mL, 5 mL, 10 mL, and 20 mL glass vials, 10 mL metered nasal spray bottles, and 3–4 mL single/dual-chamber injection pens.</li><li>Downloadable 1:1 SVG and PDF box dielines for reverse tuck-end single-vial, dual-vial, and nasal spray cartons with inserts.</li><li>3D-printed protective cold-storage case cavity tolerances and PETG vs. PLA+ polymer comparisons.</li></ul><p>Interactive web SVG label blank generator &amp; full guides: <a href=\"https://yilipeptide.com/resources/peptide-vial-label-size-chart/\">yilipeptide.com/resources/peptide-vial-label-size-chart/</a></p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Yili Peptide",
+      "affiliation": "Yili Peptide (yilipeptide.com)"
+    }
+  ],
+  "keywords": [
+    "Yili Peptide",
+    "peptide packaging",
+    "vial label dimensions",
+    "box dieline SVG",
+    "3 mL vial box",
+    "10 mL vial box",
+    "nasal spray packaging",
+    "3D printed storage case",
+    "cold-chain packaging"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://yilipeptide.com/resources/peptide-vial-label-size-chart/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://yilipeptide.com/custom-peptide-packaging/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
