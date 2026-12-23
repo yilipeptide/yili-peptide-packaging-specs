@@ -1,5 +1,7 @@
 # Peptide Container Label Specs & 1:1 Box Dielines (SVG / PDF / JSON)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578518.svg)](https://doi.org/10.5281/zenodo.25578518)
+
 Open-source packaging reference datasets and 1:1 millimeter-scale vector box dielines maintained by **[Yili Peptide](https://yilipeptide.com/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_brand)** for research-use peptide brand owners, packaging engineers, and graphic designers.
 
 All files in this repository are free to download, adapt, and import into **Adobe Illustrator, Figma, CorelDRAW, Inkscape, or CAD tools**.
