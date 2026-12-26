@@ -59,6 +59,9 @@ Related technical guides on `yilipeptide.com`:
 - **Folding Cartons, Rigid Boxes & CMYK Labels (MOQ 20/spec):** [Custom Peptide Packaging & Print Guide](https://yilipeptide.com/custom-peptide-packaging/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_custom_packaging)
 - **Rigid 3D-Printed Vial & Pen Protective Cases ($0 Mold Fee, MOQ 20):** [Custom 3D-Printed Peptide Storage Cases](https://yilipeptide.com/3d-printed-peptide-storage-cases/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_3d_cases)
 - **Dual-Chamber 4 mL Cartridges & Empty Pen Housings:** [Dual-Chamber Peptide Pens & Cartridges Guide](https://yilipeptide.com/dual-chamber-peptide-pens/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_dual_chamber)
+- **Verified B2B Packaging & Fulfillment Case Studies:** [Real NDA-Redacted Orders & Print Proofs](https://yilipeptide.com/case-studies/?utm_source=github&utm_medium=owned_editorial&utm_campaign=yili_packaging_specs_202612&utm_content=readme_case_studies)
+- **YouTube Walkthrough — 3 mL Vial Label 40×20 mm & Dielines:** [Watch Short #2 (34s)](https://youtube.com/shorts/funt5SASzPs)
+- **YouTube Walkthrough — Carton vs EVA Rigid Box vs 3D PETG Case:** [Watch Short #3 (36s)](https://youtube.com/shorts/K5dbJoTZpOU)
 - **Companion Engineering Repository:** [Single-Chamber & Dual-Chamber Injection Pen Cartridge Specs](https://github.com/yilipeptide/injection-pen-cartridge-specs) (3 mL vs. 4 mL hardware dimensions, 60U dial math, ISO 11608-2 needle compatibility & 6 pen-box insert layouts)
 
 ---
